@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>NEWS</h1>
+    <form id="userform">
+    <label>NEWS Heading:</label>
+    <input type="text" id="heading" required><br><br>
+
+    <label>DESCEPTION :</label>
+    <input type="text" id="brif" required><br><br>
+
+    <button type="button" onclick="submit()">SUBMIT</button>
+    <SCript>
+   let div1 = document.createElement('div')
+        div1.style.backgroundColor="brown"
+        div1.style.height="500px"
+        div1.style.width="700px"
+        document.body.appendChild(div1)
+
+        let h1 = document.createElement('h1')
+        h1.textContent="Heading"
+
+        div1.appendChild(h1)
+        let div2 = document.createElement('div')
+        div2.style.backgroundColor="blue"
+        div2.style.height="300px"
+        div2.style.width="300px"
+        div1.appendChild(div2)
+
+        let h2= document.createElement('h2')
+        h2.textContent="DESCRIPTION"
+        div2.appendChild(h2)
+
+        div1.onclick=function(){
+            document.getElementById("heading")
+        }
+
+
+
+
+        
+        </SCript>
+</body>
+</html>
